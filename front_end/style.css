@@ -1,0 +1,335 @@
+/* =============================
+   GLOBAL STYLES
+============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =============================
+   LOGIN PAGE
+============================= */
+
+header {
+    text-align: center;
+    padding: 30px 0;
+    background: #1f4d88;
+    color: white;
+}
+
+.login-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+#loginForm {
+    width: 350px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: 1px solid #ddd;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #1f4d88;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: #163a66;
+}
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    padding-bottom: 20px;
+    color: #777;
+}
+
+/* =============================
+   DASHBOARD LAYOUT
+============================= */
+
+.wrapper {
+    display: flex;
+    height: 100vh;
+}
+
+/* ----- SIDEBAR ----- */
+.sidebar {
+    width: 250px;
+    background: #1f1f1f;
+    color: #fff;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 14px;
+    background: #333;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.sidebar button:hover {
+    background: #505050;
+}
+
+.logout {
+    background: #d63031 !important;
+}
+
+.logout:hover {
+    background: #b22222 !important;
+}
+
+/* ----- CONTENT AREA ----- */
+.content {
+    flex: 1;
+    padding: 25px;
+    background: #f5f5f7;
+    overflow-y: auto;
+}
+
+/* Section visibility */
+.hidden {
+    display: none;
+}
+
+/* Common box styling */
+.box {
+    padding: 18px;
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+/* =============================
+   TABLE STYLING (if needed later)
+============================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #1f4d88;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f3f4f6;
+}
+
+/* =============================
+   BUTTONS (general reusable)
+============================= */
+
+.btn {
+    display: inline-block;
+    background: #1f4d88;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #163a66;
+}
+
+/* ==========================================
+   TOP NAV BAR
+========================================== */
+.top-nav {
+    height: 60px;
+    background: #1f4d88;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.menu-icon {
+    font-size: 28px;
+    cursor: pointer;
+    margin-right: 20px;
+    transition: 0.2s;
+}
+
+.menu-icon:hover {
+    opacity: 0.7;
+}
+
+.nav-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   SLIDE SIDE MENU
+========================================== */
+.side-menu {
+    position: fixed;
+    top: 60px;
+    left: -260px;
+    width: 250px;
+    height: 100%;
+    background: #1f1f1f;
+    padding: 20px;
+    transition: left 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 1000;
+}
+
+.side-menu-open {
+    left: 0;
+}
+
+.side-menu .menu-btn {
+    padding: 14px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.side-menu .menu-btn:hover {
+    background: #505050;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+.main-content {
+    margin-top: 60px;
+    padding: 20px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+}
+
+/* Table Improvement */
+#accountsTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#accountsTable th {
+    background: #1f4d88;
+    color: white;
+    padding: 12px;
+}
+
+#accountsTable td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+#accountsTable tr:nth-child(even) {
+    background: #f4f4f4;
+}
+.account-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px; /* Add margin for better separation */
+}
+
+.account-table th, .account-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    word-wrap: break-word;  /* To handle overflow text */
+}
+
+.account-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.account-table td {
+    background-color: #f9f9f9;
+}
+
+.back-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.back-btn:hover {
+    background-color: #45a049;
+}
+
+.create-account-section {
+    margin-top: 20px;
+    display: none;
+}

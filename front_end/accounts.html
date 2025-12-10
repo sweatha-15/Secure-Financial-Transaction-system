@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Accounts</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .account-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .account-table th, .account-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            word-wrap: break-word;
+            color: black; /* Change left side text color to black */
+        }
+
+        .account-table th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        .account-table td {
+            background-color: #f9f9f9;
+            max-width: 300px;
+            word-wrap: break-word;
+        }
+
+        .back-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            float: right; /* Move button to the right side */
+        }
+
+        .back-btn:hover {
+            background-color: #45a049;
+        }
+
+        .create-account-section {
+            margin-top: 20px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- Back to Dashboard Button -->
+<button class="back-btn" onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+
+<!-- CREATE ACCOUNT (Visible only for Admin) -->
+<div id="createAccountSection" class="create-account-section">
+    <h3>Create Account</h3>
+    <label>Account Type:</label>
+    <select id="newAccountType">
+        <option value="Savings">Savings</option>
+        <option value="Checking">Checking</option>
+        <option value="Business">Business</option>
+        <option value="Credit">Credit</option>
+    </select>
+
+    <label>Opening Balance:</label>
+    <input id="newOpeningBalance" type="number" value="0">
+
+    <button id="createBtn">Create Account</button>
+</div>
+
+<!-- Accounts Table -->
+
+<!-- Account Details Table -->
+<div id="accountDetails"></div>
+
+<script src="/accounts.js"></script>
+
+</body>
+</html>

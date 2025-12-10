@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Bank System</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- TOP NAVBAR -->
+    <header class="top-nav">
+        <div id="menuToggle" class="menu-icon">☰</div>
+        <h2 class="nav-title">Bank Transactions Dashboard</h2>
+    </header>
+
+    <!-- SLIDE MENU -->
+    <aside id="sideMenu" class="side-menu">
+        <button class="menu-btn" data-target="home-section">Home</button>
+        <button class="menu-btn" onclick="window.location.href='accounts.html'">Accounts</button>
+        <!-- Updated Transactions Button -->
+        <button class="menu-btn" onclick="window.location.href='transactions.html'">Transactions</button>
+        <button class="menu-btn" data-target="logs-section">Logs</button>
+
+        <button id="logoutBtn" class="logout">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HOME -->
+        <section id="home-section" class="section">
+            <h2>Welcome</h2>
+            <div class="box" id="homeUserInfo"></div>
+        </section>
+
+        <!-- TRANSACTIONS -->
+        <section id="transactions-section" class="section hidden">
+            <h2>Your Transactions</h2>
+            <div class="box">Coming Soon...</div>
+        </section>
+
+        <!-- LOGS -->
+        <section id="logs-section" class="section hidden">
+            <h2>System Logs</h2>
+            <div class="box">Coming Soon...</div>
+        </section>
+
+    </main>
+
+    <script src="/dashboard.js"></script>
+</body>
+</html>

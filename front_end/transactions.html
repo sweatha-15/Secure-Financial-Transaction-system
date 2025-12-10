@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Your Transactions</title>
+    <link rel="stylesheet" href="/style.css">
+
+    <style>
+        .transaction-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .transaction-table th, .transaction-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            word-wrap: break-word;
+            color: black;
+        }
+
+        .transaction-table th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        .transaction-table td {
+            background-color: #f9f9f9;
+            max-width: 300px;
+        }
+
+        .back-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            float: right;
+        }
+
+        .back-btn:hover {
+            background-color: #45a049;
+        }
+
+        .filter-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #aaa;
+            background: #f2f2f2;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Your Transactions</h2>
+
+    <!-- Back Button -->
+    <button class="back-btn" onclick="window.location.href='dashboard.html'">← Back to Dashboard</button>
+    <br><br><br>
+
+    <!-- Select Account -->
+    <label><strong>Select Account:</strong></label>
+    <select id="selectAccount"></select>
+
+    <!-- FILTER SECTION -->
+    <div class="filter-box">
+        <h3>Filter Transactions</h3>
+
+        <label>Start Date:</label>
+        <input type="date" id="filterStartDate">
+
+        <label>End Date:</label>
+        <input type="date" id="filterEndDate">
+
+        <label>Type:</label>
+        <select id="filterType">
+            <option value="">All</option>
+            <option value="Debit">Debit</option>
+            <option value="Credit">Credit</option>
+        </select>
+
+        <label>Min Amount:</label>
+        <input type="number" id="filterMinAmount">
+
+        <label>Max Amount:</label>
+        <input type="number" id="filterMaxAmount">
+
+        <button id="applyFiltersBtn">Apply Filters</button>
+    </div>
+
+    <!-- TRANSACTION LIST -->
+    <h3>Transactions</h3>
+    <div id="transactionsList"></div>
+    <div id="txPagination"></div>
+
+    <br><br>
+
+    <!-- MAKE TRANSACTION -->
+    <button id="newTxBtn">Make Transaction</button>
+
+    <div id="txForm" class="hidden box">
+        <h3>Create Transaction</h3>
+
+        <label>Account:</label>
+        <select id="txAccount"></select>
+
+        <label>Amount:</label>
+        <input id="txAmount" type="number">
+
+        <label>Type:</label>
+        <select id="txType">
+            <option value="Debit">Debit</option>
+            <option value="Credit">Credit</option>
+        </select>
+
+        <label>Payment Method:</label>
+        <select id="txMethod">
+            <option value="Bank Transfer">Bank Transfer</option>
+            <option value="Deposit">Deposit</option>
+            <option value="Withdraw">Withdraw</option>
+        </select>
+
+        <label>Description:</label>
+        <input id="txDesc" type="text">
+
+        <button id="submitTxBtn">Submit Transaction</button>
+    </div>
+
+    <script src="/transactions.js"></script>
+</body>
+</html>

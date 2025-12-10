@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logs</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="sidebar">
+        <h2>Menu</h2>
+        <a href="dashboard.html" class="menu-btn">Home</a>
+        <a href="accounts.html" class="menu-btn">Accounts</a>
+        <a href="transactions.html" class="menu-btn">Transactions</a>
+        <a href="audit-logs.html" class="menu-btn">Logs</a>
+        <button id="logoutBtn" class="menu-btn logout">Logout</button>
+    </div>
+
+    <div class="content">
+        <h2>Your Activity Logs</h2>
+        <div id="logsList"></div>
+        <div id="logsPagination"></div>
+    </div>
+</div>
+
+<script src="audit-logs.js"></script>
+</body>
+</html>
